@@ -9,7 +9,9 @@ Information of this kind will be added to this page as it becomes available. Che
 
 # Agenda
 
-(Times are in relation to US/Central time for convenience - details may change as we get closer to the event)
+(Times are in relation to **US/Central time** for convenience - details may change as we get closer to the event)
+
+**Click here to add the event to your calendar in your own time zone**: <a target="_blank" href="https://calendar.google.com/calendar/event?action=TEMPLATE&amp;tmeid=Mmk3Yzd1amhnbTNwc2xzNG1iNG84ZnZtNTUgNGE0NjRhNjVkMDlkNDc5NDhjZmI4Nzk2NTliNzdmNTZjMjkzYjU4ODk5MGFlNzE4MzAyNTMwNDEyMjY1NTg5YkBn&amp;tmsrc=4a464a65d09d47948cfb879659b77f56c293b588990ae718302530412265589b%40group.calendar.google.com"><img border="0" src="https://www.google.com/calendar/images/ext/gc_button1_en.gif"></a>
 
 * **12pm - 12:10pm** Reception and Introductions
 * **12:10pm - 12:20pm** Orientation
