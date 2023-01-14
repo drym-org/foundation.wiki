@@ -15,13 +15,13 @@ Information of this kind will be added to this page as it becomes available. Che
 
 * **12pm - 12:10pm** Reception and Introductions
 * **12:10pm - 12:20pm** Orientation
-* **12:20pm - 12:40pm** Symex labor analysis => Labor tree
-* **12:40pm - 1:00pm** Symex capital analysis => Capital tree
-* **1:00pm - 1:20pm** Symex ideas analysis => Ideas tree
-* **1:20pm - 1:40pm** Symex hierarchical appraisal and reconciliation
-* **1:40pm - 1:50pm** Recess
-* **1:50pm - 2:05pm** Qi labor analysis => Labor tree
-* **2:05pm - 2:20pm** Qi capital analysis => Capital tree
-* **2:20pm - 2:35pm** Qi ideas analysis => Ideas tree
-* **2:35pm - 2:50pm** Qi hierarchical appraisal and reconciliation
+* **12:20pm - 12:30pm** Review Symex prepared labor tree
+* **12:30pm - 12:50pm** Symex capital analysis => Capital tree
+* **12:50pm - 1:00pm** Review Symex ideas tree + add antecedents
+* **1:00pm - 1:20pm** Review Symex prepared labor appraisal
+* **1:20pm - 1:40pm** Symex capital appraisal
+* **1:40pm - 2:00pm** Symex ideas and antecedents appraisal
+* **2:00pm - 2:10pm** Recess
+* **2:10pm - 2:30pm** Symex Pricing and Valuation
+* **2:30pm - 2:50pm** Qi Preview
 * **2:50pm - 3:00pm** Reflection and Conclusion
