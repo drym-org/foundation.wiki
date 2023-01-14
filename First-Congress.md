@@ -7,6 +7,19 @@ This page is intended to contain information that's relevant to the [First Congr
 
 Information of this kind will be added to this page as it becomes available. Check back often!
 
+# Date and Time in Different Timezones
+
+Sat Jan 14 1000 America/Vancouver - 1200 America/Chicago - 1300 America/Toronto - 1800 Etc/GMT - 1900 Europe/Berlin - 2330 Asia/Kolkata – Sun Jan 15 0200 Asia/Singapore
+
+# Where
+
+[ABE Congress gather.town](https://app.gather.town/app/aoo9sjeCeRnN1dhu/abe-congress)
+
+# What you'll need
+
+You may need Google Docs or a text editor. You may need to email documents you create to me at sid at drym dot org.
+If you've used a tool called Miro or any other graphical tool and are pretty fluent with it, that would be helpful!
+
 # Agenda
 
 (Times are in relation to **US/Central time** for convenience - details may change as we get closer to the event)
