@@ -17,8 +17,9 @@ Sat Jan 14 1000 America/Vancouver - 1200 America/Chicago - 1300 America/Toronto 
 
 # What you'll need
 
-You may need Google Docs or a text editor. You may need to email documents you create to me at sid at drym dot org.
-If you've used a tool called Miro or any other graphical tool and are pretty fluent with it, that would be helpful!
+- You may need Google Docs or a text editor. You may need to email documents you create to me at sid at drym dot org.
+- If you've used a tool called Miro or any other graphical tool and are pretty fluent with it, that would be helpful!
+- Would be helpful to review this document on the process we'll follow: [DIA Process](https://github.com/drym-org/foundation/blob/main/DIA.md).
 
 # Agenda
 
