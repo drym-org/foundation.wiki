@@ -3,4 +3,4 @@
 This is a place for community resources and events.
 
 * [[Calendar]]
-* [[First Congress]]
+* [[Congresses]]
