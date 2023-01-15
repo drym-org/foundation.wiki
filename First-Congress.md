@@ -8,6 +8,11 @@
 
 We went through several steps of DIA for the Symex project and agreed to complete the remaining steps in the process offline. We did not consider the Qi project while in session, and agreed to start doing it asynchronously.
 
+# Docket
+
+1. DIA for Symex
+2. DIA for Qi
+
 # Agenda
 
 The congress met online at 12pm US/Central and followed this agenda (Times are in relation to **US/Central time** for convenience):
