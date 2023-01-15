@@ -231,6 +231,11 @@ This will be added here when it is completed.
 
 We agreed that all attendees (enumerated in the list below) are attributable an equal share of the DIA attribution (5%, according to the constitution) in the appraised project (i.e. Symex), based on the reasoning that, as one attendee put it, "we are all equally part of the body" of the congress that met this day, even if some were not able to stay for the entire duration.
 
+# Learnings
+
+- We agreed that the DIA process should be done in advance as much as possible, with incremental live discussion stages, as conducting the full process live is infeasible even for a single project (much less two!).
+- As an alternative to the 1-N-N² rule for reconciling appraisals, we discussed the possibility of treating labor as being valuable to users and capital as being valuable to developers, and following that line of thinking to develop alternative weightings or even trees.
+
 # Summary of Remaining Items
 
 - Independent appraisal + shared reconciliation of Ideas and Antecedents tree.
