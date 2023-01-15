@@ -34,7 +34,7 @@ The congress met online at 12pm US/Central and followed this agenda (Times are i
 
 The draft constitution in effect was [93dad02](https://github.com/drym-org/foundation/blob/93dad02c01ad1fb657a958d618cd77903bcc4e86/CONSTITUTION.md).
 
-The DIA process followed was [5b6fa22](https://github.com/drym-org/foundation/blob/5b6fa221b9b683ebc438e8fe667eaf651960c748/DIA.md).
+The DIA process followed was [5b6fa22](https://github.com/drym-org/foundation/blob/5b6fa221b9b683ebc438e8fe667eaf651960c748/DIA.md) live, and [0789bb9](https://github.com/drym-org/foundation/blob/0789bb94a91798812587b08e4ebba325145df118/DIA.md) afterwards.
 
 The labor input for Symex was [b905f63](https://github.com/drym-org/symex.el/blob/b905f63bcd3161561de08a4ea4a5108590f85da9/abe/labor-anonymized.md)
 
