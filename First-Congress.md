@@ -4,14 +4,14 @@
 
 **Adjacent congresses:** Previous [None] | [[Up|Congresses]] | Next [None]
 
+# Docket
+
+1. Conduct DIA for Symex
+2. Conduct DIA for Qi
+
 # Summary
 
 We went through several steps of DIA for the Symex project and agreed to complete the remaining steps in the process offline. We did not consider the Qi project while in session, and agreed to start doing it asynchronously.
-
-# Docket
-
-1. DIA for Symex
-2. DIA for Qi
 
 # Agenda
 
