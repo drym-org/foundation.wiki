@@ -217,7 +217,8 @@ In light of the learnings (regarding how much time the process would need) from 
 
 ### Agreed-upon Ideas and Antecedents Appraisal
 
-This will be added here when it is completed.
+
+<img width="800" alt="Symex ideas + antecedents" src="https://user-images.githubusercontent.com/401668/214153506-5a445721-b4e3-415d-a736-13865b2351af.jpg">
 
 ## Reconcile the Appraisals
 
