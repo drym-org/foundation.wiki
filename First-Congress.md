@@ -215,6 +215,8 @@ In light of the learnings (regarding how much time the process would need) from 
 		* A menu-driven interface [30%]
 		* A modal interface library [70%]
 
+Note: we realized that descriptions like "Lisp structural editing package A" are _too_ anonymized. To facilitate appraisal, Sid (a project representative) provided additional context on the extent of use of these various libraries. These are reflected in the updated capital file in [247c571](https://github.com/drym-org/symex.el/blob/247c5714bff8928ae3e03181f0dfb225fb1d973e/abe/capital-anonymized.md).
+
 ### Agreed-upon Ideas and Antecedents Appraisal
 
 <img width="800" alt="Symex ideas + antecedents" src="https://user-images.githubusercontent.com/401668/214153506-5a445721-b4e3-415d-a736-13865b2351af.jpg">
